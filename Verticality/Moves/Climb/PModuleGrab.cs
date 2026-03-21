@@ -35,7 +35,7 @@ namespace Verticality.Moves.Climb
         public override void DoApply(float dt, Entity entity, EntityPos pos, EntityControls controls)
         {
             bool grabYLowered = false;
-            Vec3d walkVectorRelativeToGrabFace = controls.WalkVector.RotatedCopy(grab.grabPos.Face.HorizontalAngleIndex * -GameMath.PIHALF);
+            Vec3d walkVectorRelativeToGrabFace = controls.WalkVector.RotatedCopy(grab.grabPos.Face.HorizontalAngleIndex * GameMath.PIHALF);
             
             controls.IsClimbing = true;
 
